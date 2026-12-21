@@ -11,4 +11,6 @@ public interface PostService {
     PostDTO createPost(PostDTO postDTO);
 
     PostDTO getPostById(Long postId);
+
+    PostDTO updateById(PostDTO inputPost, Long postId);
 }
